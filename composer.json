@@ -2,7 +2,7 @@
     "name": "rareloop/primer-core",
     "require": {
         "php": ">=8.1",
-        "symfony/finder": "^6.4 || ^7.0",
+        "symfony/finder": "^6.4.24 || ^7.0",
         "twig/twig": "^3.21.1",
         "illuminate/collections": "^10 || ^11",
         "league/commonmark": "^2.7.1",
